@@ -1,6 +1,6 @@
 {
   "name": "react-use-in-view",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "A lightweight React Hook for detecting element visibility using the Intersection Observer API.",
   "license": "MIT",
   "type": "module",
@@ -28,16 +28,16 @@
     "tsup": "^8.0.0",
     "typescript": "^7.0.2"
   },
-"keywords": [
-  "react",
-  "react-hook",
-  "react-hooks",
-  "use-in-view",
-  "intersection-observer",
-  "visibility",
-  "viewport",
-  "element-visibility",
-  "scroll-animation",
-  "lazy-loading"
-]
+  "keywords": [
+    "react",
+    "react-hook",
+    "react-hooks",
+    "use-in-view",
+    "intersection-observer",
+    "visibility",
+    "viewport",
+    "element-visibility",
+    "scroll-animation",
+    "lazy-loading"
+  ]
 }
